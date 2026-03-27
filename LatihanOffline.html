@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latihan 1 - HTML5</title>
+</head>
+<body style="margin-left: 50px; margin-right: 50px;">
+    <header>
+        <h1>Selamat Datang</h1>
+        <p>Belajar elemen semantik HTML5</p>
+    </header>
+    <nav>
+        <a href="#tentang">Tentang</a> |
+        <a href="#kursus">Kursus</a> |
+        <a href="#kontak">Kontak</a> |
+        <a href="#form">Form</a>
+    </nav>
+    <section id="tentang">
+        <h2>Tentang Halaman Ini</h2>
+        <p>Halaman ini dibuat untuk pemahaman mahasiswa atas pengerjaan dalam html.</p>
+    </section>
+    <section id="kursus">
+        <h2>Daftar Kursus</h2>
+        <table border="1">
+            <tr>
+                <th>No</th>
+                <th>Nama Kursus</th>
+                <th>Durasi</th>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>Dasar HTML & CSS</td>
+                <td>4 Minggu</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>JavaScript Fundamental</td>
+                <td>6 Minggu</td>
+            </tr>
+        </table>
+    </section>
+    <form id="kontak">
+        <h2>Hubungi Kami</h2>
+        
+        <label for="nama">Nama: </label>
+        <input type="text" id="nama" name="nama"> <br> <br>
+        
+        <label for="email">Email: </label>
+        <input type="email" id="email" name="email"> <br> <br>
+        
+        <label for="pesan">Pesan: </label> <br>
+        <textarea name="pesan" id="pesan" rows="4" cols="20"></textarea> <br> <br>
+        
+        <input type="submit" value="Kirim">
+    </form>
+    <form id="form">
+        <h2>Form</h2>
+        <p style="font-size: 18px;">Jika anda ingin memperkenalkan diri lebih jauh, silahkan mengisi formulir dibawah ini (minimal 17 tahun).</p>
+        
+        <label for="nama_lengkap">Nama Lengkap</label> <br>
+        <input type="text" id="nama_lengkap" name="nama_lengkap"> <br> <br>
+        
+        <label for="tanggal_lahir">Tanggal Lahir</label> <br>
+        <input type="date" id="tanggal_lahir" name="tanggal_lahir" max="2009-12-31"> <br>
+        
+        <p>
+            Jenis Kelamin <br>
+            
+            <input type="radio" id="Laki-laki" name="jenis_kelamin" value="Laki-laki">
+            <label for="Laki-laki">Laki-laki</label> <br>
+            
+            <input type="radio" id="Perempuan" name="jenis_kelamin" value="Perempuan">
+            <label for="Perempuan">Perempuan</label> <br>
+        </p>
+
+        <label for="warna">Warna Kesukaan</label> <br>
+        <input type="color" id="warna" name="warna"> <br> <br>
+
+        <label for="bangun">Jam Bangun Pagi</label> <br>
+        <input type="time" id="bangun" name="bangun"> <br> <br>
+
+        <label for="bulan">Bulan dan Tahun yang Kamu Sukai (Difaktorkan oleh momen, kenangan, dan sebagainya)</label> <br>
+        <input type="month" id="bulan" name="bulan" max=""> <br>
+
+        <p>
+            Bahasa yang Dikuasai <br>
+
+            <input type="checkbox" id="Indonesia" name="bahasa" value="Indonesia">
+            <label for="Indonesia">Bahasa Indonesia</label> <br>
+
+            <input type="checkbox" id="Inggris" name="bahasa" value="Inggris">
+            <label for="Inggris">Bahasa Inggris / English</label> <br>
+            
+            <input type="checkbox" id="Mandarin" name="bahasa" value="Mandarin">
+            <label for="Mandarin">Bahasa Mandarin / Hua Yu</label> <br>
+
+            <input type="checkbox" id="Jepang" name="bahasa" value="Jepang">
+            <label for="Pendiam">Bahasa Jepang / Nihongo</label> <br>
+
+            <input type="checkbox" id="Korea" name="bahasa" value="Korea">
+            <label for="Pendiam">Bahasa Korea / Hangeul </label> <br>
+        </p>
+
+        <label for="gambar">Gambar apa yang menggambarkan kamu?</label> <br>
+        <input type="file" id="gambar" name="gambar" accept="image/*"> <br> <br>
+
+        <label for="nilai">Jika kamu disuruh menilai dirimu sendiri, berapakah nilainya?</label> <br>
+        <input type="number" id="nilai" name="nilai" min="1" max="10"> <br> <br>
+
+        <label for="kirim">Sudah selesai? GAS KIRIM!</label> <br>
+        <input type="image" src="Tombol.webp" alt="Kirim" width="200px" height="200px">
+
+    </form>
+    <footer>
+        <p>&copy; 2026 oleh Davino Hiuandika alias Bui Hong </p>
+    </footer>
+</body>
+</html>
